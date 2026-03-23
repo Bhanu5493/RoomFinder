@@ -1,0 +1,5 @@
+{
+  "name": "AI Room Rental Finder",
+  "description": "A smart, full-stack AI-powered room rental finder with real-time chat, fraud detection, and smart recommendations.",
+  "requestFramePermissions": ["geolocation"]
+}
